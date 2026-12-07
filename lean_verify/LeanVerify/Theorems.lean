@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms kuka_heavy_precision_reentrancy_blocked
+#print axioms kuka_heavy_precision_underpaid_rejected
+#print axioms kuka_heavy_precision_zero_owner_rejected
+#print axioms kuka_heavy_precision_mint_preserves_cap
+#print axioms kuka_heavy_precision_mint_conserves_supply_diff
+end LeanVerify
